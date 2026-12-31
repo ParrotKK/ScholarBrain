@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>糯米学伴 ScholarBrain · 课程复习与论文精读</title>
+  <meta name="description" content="糯米学伴是一款面向课程复习与论文精读的 Android 智能体。试试课件问答、原页溯源、论文读图和翻卡复习，观看完整应用操作演示。">
+  <meta name="theme-color" content="#f6faff">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.26 3.38.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.15 11.15 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.47-2.72 5.45-5.31 5.74.42.37.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8l-6-6v6h6M8 12h8M8 16h6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.6q0-2.7 2.4-1.4l13 7.4q2.4 1.4 0 2.8l-13 7.4Q6 22.1 6 19.4Z"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="flip" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 9M21 3v6h-6m6 3A9 9 0 0 1 5.6 18.4L3 15m0 6v-6h6"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+    <symbol id="spark" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M16 3Q18-2 20 3C22 13 23 14 33 16Q38 18 33 20C23 22 22 23 20 33Q18 38 16 33C14 23 13 22 3 20Q-2 18 3 16C13 14 14 13 16 3Z"/></symbol>
+  </svg>
+  <a class="skip" href="#try">跳到交互体验</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/logo.svg" width="42" height="42" alt="">ScholarBrain</a>
+      <nav aria-label="页面导航">
+        <a href="#top" aria-current="location">产品概览</a>
+        <a href="#try">交互体验</a>
+        <a href="#demo">实机演示</a>
+        <a href="#tech">技术原理</a>
+      </nav>
+      <a class="github" href="https://github.com/ParrotKK/ScholarBrain" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub<svg class="external"><use href="#up"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section id="top" class="hero" aria-labelledby="title">
+      <div class="wave" aria-hidden="true"></div>
+      <div class="wrap stage">
+        <div class="intro">
+          <h1 id="title">糯米学伴<svg aria-hidden="true"><use href="#spark"/></svg><svg aria-hidden="true"><use href="#spark"/></svg></h1>
+          <p class="slogan">陪你读课件，也陪你读论文。</p>
+          <p class="lead">一款懂课程与科研的 Android 智能体。导入资料，带着截图提问，点开引用核对原页，再把难点做成复习闪卡。</p>
+          <div class="cta">
+            <a class="primary" href="#demo" id="watch"><svg><use href="#play"/></svg>观看演示 <span>05:27</span></a>
+            <a class="secondary" href="#try">交互体验<svg><use href="#down"/></svg></a>
+          </div>
+        </div>
+        <div class="visual">
+          <img class="phone" src="assets/home.webp" alt="安卓应用首页，右上角可切换课程与科研模式" width="590" height="1080" fetchpriority="high">
+          <div class="book-tile" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><defs>
+              <linearGradient id="leftpage" x2="1" y2="1"><stop stop-color="#8dcbff"/><stop offset="1" stop-color="#1e55ee"/></linearGradient>
+              <linearGradient id="rightpage" x2=".3" y2="1"><stop stop-color="#79abff"/><stop offset="1" stop-color="#2150fb"/></linearGradient>
+            </defs><path fill="#1441d3" d="M4 15q16-2 28 8 12-10 28-8v36q-14-1-28 5-14-6-28-5Z"/><path fill="url(#leftpage)" d="M7 9q15-1 25 9v35Q22 44 7 44Z"/><path fill="url(#rightpage)" d="M57 9q-15-1-25 9v35q10-9 25-9Z"/><path d="M32 18v34M13 19l12 4m-12 4 9 3" stroke="white" stroke-opacity=".86" stroke-width="2.8"/></svg>
+          </div>
+          <div class="layers-tile" aria-hidden="true">
+            <svg viewBox="0 0 66 66"><defs><linearGradient id="violet" x2=".6" y2="1"><stop stop-color="#dad9ff"/><stop offset="1" stop-color="#8272ff"/></linearGradient></defs>
+              <path d="M6 43l27-14 27 14-27 14Z" fill="#5735db" stroke="#5735db" stroke-width="6"/>
+              <path d="M6 33l27-14 27 14-27 14Z" fill="#8e80fa" stroke="#8e80fa" stroke-width="6"/>
+              <path d="M6 23 33 9l27 14-27 14Z" fill="url(#violet)" stroke="url(#violet)" stroke-width="6"/><path d="M9 26l24 12 24-12" stroke="white" stroke-opacity=".6"/></svg>
+          </div>
+          <img class="mochi" src="assets/mochi.webp" alt="" width="1340" height="1212">
+          <svg class="gold" aria-hidden="true"><use href="#spark"/></svg>
+        </div>
+      </div>
+    </section>
+    <section id="try" class="wrap block">
+      <div class="section-head">
+        <h2>试着问问糯米</h2>
+        <div class="modes" role="group" aria-label="切换体验模式">
+          <button aria-pressed="true" data-mode="0"><svg><use href="#book"/></svg>课程模式</button>
+          <button aria-pressed="false" data-mode="1"><svg><use href="#paper"/></svg>科研模式</button>
+        </div>
+      </div>
+      <div class="workbench">
+        <div class="choose">
+          <h3 id="file"></h3>
+          <div id="questions" role="group" aria-label="选择一个示例问题"></div>
+          <p class="hint">这里使用预设问答，点击引用可以查看资料原页。</p>
+        </div>
+        <div class="answer">
+          <div class="persona"><img id="avatar" width="46" height="46" alt="">糯米学伴</div>
+          <div aria-live="polite" aria-atomic="true">
+            <h3 id="summary"></h3>
+            <p id="reply"></p>
+          </div>
+          <div class="tools">
+            <button id="cite" aria-haspopup="dialog"><svg><use href="#paper"/></svg><span></span><svg class="external"><use href="#up"/></svg></button>
+            <button id="card" aria-haspopup="dialog"><svg><use href="#stack"/></svg>翻卡自测</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="demo" class="block film">
+      <div class="wrap">
+        <div class="section-head"><h2>实机演示</h2><a class="link" href="https://github.com/ParrotKK/ScholarBrain/releases/download/v1.0.0/ScholarBrain.mp4">下载 1080p 视频<svg><use href="#down"/></svg></a></div>
+        <div class="theater">
+          <div class="player">
+            <video id="video" controls playsinline preload="none" poster="assets/poster.webp" src="assets/demo.mp4" aria-label="糯米学伴讲解与 Android 模拟器实录，时长 5 分 27 秒"></video>
+            <button id="start" aria-label="播放糯米学伴演示"><svg><use href="#play"/></svg></button>
+          </div>
+          <div id="chapters" role="group" aria-label="跳转到视频章节">
+            <button data-time="0"><time>00:00</time>一道错题，怎么多删了一个？</button>
+            <button data-time="27.36"><time>00:27</time>检索和自检的原理</button>
+            <button data-time="88.03"><time>01:28</time>开发工具与 AI 协作</button>
+            <button data-time="125.2"><time>02:05</time>导入课件，上传截图排错</button>
+            <button data-time="199.93"><time>03:20</time>读懂论文图表，准备组会</button>
+            <button data-time="278.03"><time>04:38</time>日历、闪卡与历史对话</button>
+          </div>
+        </div>
+        <p id="playback" role="status"></p>
+      </div>
+    </section>
+    <section id="tech" class="wrap block">
+      <div class="section-head"><h2>糯米如何找到答案？</h2></div>
+      <div class="process">
+        <details open>
+          <summary>先保留每一页的出处<svg><use href="#next"/></svg></summary>
+          <p>导入 81 页的贪心算法课件后，手机把正文切成 115 个片段，每段都记着来源和页码。遇到扫描件，还能通过文字识别提取内容。</p>
+        </details>
+        <details>
+          <summary>判断该查讲义，还是查网络<svg><use href="#next"/></svg></summary>
+          <p>智能体根据问题和当前模式决定直接回答、检索本地资料、联网搜索，或同时查询两边。问起老师课件里的证明，优先查讲义。想了解最新论文，科研模式可以查 arXiv。</p>
+        </details>
+        <details>
+          <summary>把关键词与语义检索结合起来<svg><use href="#next"/></svg></summary>
+          <p>BM25 负责匹配原文中的关键词。配置向量模型后，糯米还会召回意思相近但用词不同的片段，再合并排序。即使向量索引暂时不可用，仍可按关键词查找。</p>
+        </details>
+        <details>
+          <summary>检查证据，再把引用连回原页<svg><use href="#next"/></svg></summary>
+          <p>模型检查片段能否回答当前问题。相关性不足时，智能体会改写问题并在重试次数内重新检索。回答里的引用沿用片段保存的页码，方便你打开原件核对。</p>
+        </details>
+      </div>
+      <div class="links">
+        <a href="https://github.com/ParrotKK/ScholarBrain#运行环境" class="link" target="_blank" rel="noopener">查看源码与运行说明<svg><use href="#up"/></svg></a>
+        <a href="https://github.com/ParrotKK/ScholarBrain/releases/download/v1.0.0/ScholarBrain.pptx" class="link">下载项目介绍 PPT<svg><use href="#down"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt="">ScholarBrain</a><a href="#top">返回顶部 ↑</a></div></footer>
+  <dialog id="source" aria-labelledby="source-title">
+    <div class="modal-bar"><h3 id="source-title"></h3><button id="zoom" aria-controls="original">放大原文</button><button class="close" aria-label="关闭原页"><svg><use href="#x"/></svg></button></div>
+    <div class="paper-view"><img id="original" alt=""></div><p id="caption"></p>
+  </dialog>
+  <dialog id="study" aria-labelledby="card-title">
+    <div class="modal-bar"><h3 id="card-title">翻卡自测</h3><button class="close" aria-label="关闭自测"><svg><use href="#x"/></svg></button></div>
+    <button id="turn"><span id="side"></span><strong id="card-copy" aria-live="polite"></strong><span><svg><use href="#flip"/></svg><span id="instruction"></span></span></button>
+  </dialog>
+</body>
+</html>
